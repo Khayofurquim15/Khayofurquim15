@@ -1,7 +1,7 @@
 # Olá seja bem vindo ao meu perfil ✋ 🤓
 
 ## Quem sou eu?
-Um jovem estudante do ensino médio, começando no grande mundo da programação, com o grande objetivo de ser um Engenheiro Software, aquele que entenda os problemas da empresa e consiga criar uma solução inteligente;
+Um jovem estudante do ensino médio, começando no vasto mundo da programação, com o grande objetivo de se tornar um Engenheiro Software, aquele que entenda os problemas da empresa e consiga criar soluções inteligentes para resolver;
 
 -> Faço, erro e tento de novo, pois mesmo que seja difícil o importante é tentar e aprender com isso; 📌
 
