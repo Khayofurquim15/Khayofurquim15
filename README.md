@@ -3,7 +3,7 @@
 ## Quem sou eu?
 Um jovem estudante do ensino médio, começando no vasto mundo da programação, com o grande objetivo de se tornar um Engenheiro Software, aquele que entenda os problemas da empresa e consiga criar soluções inteligentes para resolver;
 
--> Faço, erro e tento de novo, pois mesmo que seja difícil o importante é tentar e aprender com isso; 📌
+-> Eu faço, erro e tento de novo, pois mesmo que seja difícil o importante é tentar e aprender com isso; 📌
 
 "Não existe almoço grátis!"; 🚀
 
@@ -25,7 +25,7 @@ Um jovem estudante do ensino médio, começando no vasto mundo da programação,
 - FastfyJS;
 - MySQL;
 - PostgreSQL;
-- Docker
+- Docker;
 - Inglês Basico;
 - CloudCode;  //Ferramenta e não muleta!
 ## };
