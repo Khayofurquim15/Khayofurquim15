@@ -25,6 +25,7 @@ Um jovem estudante do ensino médio, começando no vasto mundo da programação,
 - FastfyJS;
 - MySQL;
 - PostgreSQL;
-- Inglês;
+- Docker
+- Inglês Basico;
 - CloudCode;  //Ferramenta e não muleta!
 ## };
