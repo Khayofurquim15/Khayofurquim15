@@ -1,7 +1,7 @@
 # Olá seja bem vindo ao meu perfil ✋ 🤓
 
 ## Quem sou eu?
-Eu sou um jovem de 16 anos do ensino medio, que está no grande caminho para se tornar um Engenheiro Software.
+Um jovem estudante do ensino médio, começando no grande mundo da programação, com o grande objetivo de ser um Engenheiro Software, aquele que entenda os problemas da empresa e consiga criar uma solução inteligente;
 
 -> Faço, erro e tento de novo, pois mesmo que seja difícil o importante é tentar e aprender com isso; 📌
 
