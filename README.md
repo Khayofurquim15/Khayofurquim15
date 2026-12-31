@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá seja bem vindo ao meu perfil ✋
 
-<!--
-**Khayofurquim15/Khayofurquim15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Quem sou eu?
+Eu sou um jovem de 16 anos do ensino medio, que está no grande caminho para se tornar um Engenheiro Software.
 
-Here are some ideas to get you started:
+-> Faço, erro e tento de novo, pois mesmo que seja difícil o importante é tentar e aprender 📌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+"Não existe almoço grátis!"; 🚀
+
+## Tecnologias ☢️
+
+- HTML - CSS - JavaScript - Git e GitHub;
+  
+- Figma - React - NodeJS - ExpressJS;
+  
+- PrismaJS - MongoDB;
+
+### Tecnologias favoritas ->
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=JavaScript&logoColor=black" alt="javascript-badge" />
+<img src="https://img.shields.io/badge/React-61DAFB.svg?style=for-the-badge&logo=React&logoColor=black" alt="react-badge" />
+<img src="https://img.shields.io/badge/Node.js-5FA04E.svg?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="nodejs-badge" />
